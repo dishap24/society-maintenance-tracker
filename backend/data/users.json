@@ -1,0 +1,18 @@
+[
+  {
+    "id": "u1",
+    "email": "resident@test.com",
+    "password": "resident123",
+    "role": "resident",
+    "name": "Resident User",
+    "unit": "Block A - 402"
+  },
+  {
+    "id": "u2",
+    "email": "admin@test.com",
+    "password": "admin123",
+    "role": "admin",
+    "name": "Society Admin User",
+    "unit": "Admin Office"
+  }
+]
